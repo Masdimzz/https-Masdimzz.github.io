@@ -3,41 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Masdimzz</title>
+  <title>Alya MD — MasDimzz</title>
   <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      margin: 0;
       min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: #0f172a;
-      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: #0d1117;
+      color: #e6edf3;
       font-family: system-ui, -apple-system, sans-serif;
-      text-align: center;
-      padding: 24px;
     }
     .card {
+      width: 100%;
       max-width: 460px;
-      background: #1e293b;
-      border: 1px solid #334155;
-      border-radius: 16px;
-      padding: 28px;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 14px;
+      padding: 24px;
     }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 1.75rem;
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 139, 253, 0.15);
+      color: #79c0ff;
+      margin-bottom: 12px;
     }
-    p {
-      margin: 0;
-      color: #cbd5e1;
-      line-height: 1.5;
+    h1 { font-size: 24px; margin-bottom: 8px; }
+    p { font-size: 14px; line-height: 1.6; color: #8b949e; margin-bottom: 18px; }
+    .list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+    .list li {
+      background: #0d1117;
+      border: 1px solid #21262d;
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #238636;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
     }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Halo, Masdimzz</h1>
-    <p>Website GitHub Pages sudah aktif dan berjalan.</p>
-  </div>
+  <main class="card">
+    <span class="badge">WhatsApp Bot • Node.js</span>
+    <h1>Alya MD</h1>
+    <p>Dikembangkan dan dikelola oleh <strong>MasDimzz</strong> dengan fitur plugin modular dan tampilan status berbasis canvas.</p>
+    <ul class="list">
+      <li>⚡ <strong>.ping</strong> — Cek latensi & statistik server</li>
+      <li>🎵 <strong>.play</strong> — Cari & unduh audio</li>
+      <li>👋 <strong>.setgoodbye</strong> — Atur pesan keluar grup</li>
+    </ul>
+    <a class="btn" href="https://github.com/Masdimzz/https-Masdimzz.github.io">Lihat Repository</a>
+  </main>
 </body>
 </html>
