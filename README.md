@@ -15,3 +15,21 @@ alya-md/
 ├── index.js          # Entry point bot
 ├── .env              # Konfigurasi rahasia & variabel lingkungan
 └── package.json      # Dependensi Node.js
+```
+## 🚀 Cara Menjalankan Bot
+```bash
+npm install
+npm start
+```
+## 📋 Daftar Perintah Utama
+
+| Perintah | Kategori | Fungsi |
+| :--- | :--- | :--- |
+| `.ping` | Sistem | Cek respons bot & metrik canvas server |
+| `.play` | Media | Cari & unduh audio |
+| `.setgoodbye` | Grup | Atur pesan keluar anggota grup |
+| `.bratvid` | Stiker | Buat stiker video teks |
+
+## 👤 Owner
+- **Owner:** MasDimzz
+- **GitHub:** [@Masdimzz](https://github.com/Masdimzz)
